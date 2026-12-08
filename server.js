@@ -13,7 +13,7 @@ app.use((req, res, next) => {
 });
 
 app.get('/', (req, res) => {
-    res.send("My Week 2 API!")
+    res.send("My Week 2 API!");
 	// res.sendFile(path.join(__dirname, 'views/index.html')); // Test
 });
 
